@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+
+# Database and backup files
+*.db
+*.pkl
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+
+
+inventory.db
+inventory.pkl
+
+
+
